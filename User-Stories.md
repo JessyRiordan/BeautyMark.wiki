@@ -12,10 +12,10 @@
 
 **A beauty customer can delete a beauty product (item) so that they know they do not own it anymore.** [#7](https://github.com/JessyRiordan/BeautyMark/issues/7)
 
-**A beauty customer can share a beauty product (item) via email so that they can recommend products to other beauty lovers.**
+**A beauty customer can share a beauty product (item) via email so that they can recommend products to other beauty lovers.** [#8](https://github.com/JessyRiordan/BeautyMark/issues/8)
 
-**A beauty customer can share a beauty product (item) via twitter so that they can recommend products to other beauty lovers.**
+**A beauty customer can share a beauty product (item) via twitter so that they can recommend products to other beauty lovers.** [#9](https://github.com/JessyRiordan/BeautyMark/issues/9)
 
-**A beauty customer can share a beauty product (item) via Facebook so that they can recommend products to other beauty lovers.**
+**A beauty customer can share a beauty product (item) via Facebook so that they can recommend products to other beauty lovers.** [#10](https://github.com/JessyRiordan/BeautyMark/issues/10)
 
-**A beauty customer can click on links to beauty websites (Sephora, Ulta, etc.) so that they can repurchase products they have used up.**
+**A beauty customer can click on links to beauty websites (Sephora, Ulta, etc.) so that they can repurchase products they have used up.** [#11](https://github.com/JessyRiordan/BeautyMark/issues/11)
