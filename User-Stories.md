@@ -10,4 +10,4 @@
 
 **A beauty customer can rate a beauty product (item) so that they can later decide to repurchase.**
 
-**A beauty customer can delete a beauty product so 
+**A beauty customer can delete a beauty product so that they know it is empty.**
