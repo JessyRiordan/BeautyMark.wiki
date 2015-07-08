@@ -1,3 +1,5 @@
+# Login Page
+![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/login_page.png)
 # Home Page
 ![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/homepage.png)
 # Category Detail Page
