@@ -1,4 +1,4 @@
-# User Stories
+# User Stories - All
 
 **A beauty customer can log into BeautyMark to see their account details with their virtual beauty products.** [#2](https://github.com/JessyRiordan/BeautyMark/issues/2)
 
