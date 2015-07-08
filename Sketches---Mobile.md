@@ -1,4 +1,13 @@
 # Mobile
+## Basics
+### Header
+![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/header.png)
+### Footer
+![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/footer.png)
+### Add Button
+![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/add_button.png)
+### One Item
+![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/one_item.png)
 ## Login Page
 ![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/login_page.png)
 ## Home Page
