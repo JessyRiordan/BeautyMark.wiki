@@ -18,17 +18,17 @@
 
 **A beauty customer can input new beauty products (items) so that they can keep track of the beauty products they own.** [#4](https://github.com/JessyRiordan/BeautyMark/issues/4)
 
-A beauty customer can input new Nail products so that they can keep track of them.
+* A beauty customer can input new Nail products so that they can keep track of them.
 
-A beauty customer can input new Eye products so that they can keep track of them.
+* A beauty customer can input new Eye products so that they can keep track of them.
 
-A beauty customer can input new Face products so that they can keep track of them.
+* A beauty customer can input new Face products so that they can keep track of them.
 
-A beauty customer can input new Lip products so that they can keep track of them.
+* A beauty customer can input new Lip products so that they can keep track of them.
 
 * A beauty customer can input new Hair products so that they can keep track of them.
 
-A beauty customer can input new Tool products so that they can keep track of them.
+* A beauty customer can input new Tool products so that they can keep track of them.
 
 **A beauty customer can log out of BeautyMark so that no one else can access their data.**
 
