@@ -18,7 +18,17 @@
 
 **A beauty customer can input new beauty products (items) so that they can keep track of the beauty products they own.** [#4](https://github.com/JessyRiordan/BeautyMark/issues/4)
 
-**A beauty customer can delete a beauty product (item) so that they know they do not own it anymore.** [#7](https://github.com/JessyRiordan/BeautyMark/issues/7)
+A beauty customer can input new Nail products so that they can keep track of them.
+
+A beauty customer can input new Eye products so that they can keep track of them.
+
+A beauty customer can input new Face products so that they can keep track of them.
+
+A beauty customer can input new Lip products so that they can keep track of them.
+
+* A beauty customer can input new Hair products so that they can keep track of them.
+
+A beauty customer can input new Tool products so that they can keep track of them.
 
 **A beauty customer can log out of BeautyMark so that no one else can access their data.**
 
@@ -26,12 +36,12 @@
 
 **A beauty customer can rate a beauty product (item) so that they can later decide to repurchase.** [#6](https://github.com/JessyRiordan/BeautyMark/issues/6)
 
+**A beauty customer can delete a beauty product (item) so that they know they do not own it anymore.** [#7](https://github.com/JessyRiordan/BeautyMark/issues/7)
+
 **A beauty customer can share a beauty product (item) via email so that they can recommend products to other beauty lovers.** [#8](https://github.com/JessyRiordan/BeautyMark/issues/8)
 
 **A beauty customer can share a beauty product (item) via twitter so that they can recommend products to other beauty lovers.** [#9](https://github.com/JessyRiordan/BeautyMark/issues/9)
 
 **A beauty customer can share a beauty product (item) via Facebook so that they can recommend products to other beauty lovers.** [#10](https://github.com/JessyRiordan/BeautyMark/issues/10)
-
-## Someday...
 
 **A beauty customer can click on links to beauty websites (Sephora, Ulta, etc.) so that they can repurchase products they have used up.** [#11](https://github.com/JessyRiordan/BeautyMark/issues/11)
