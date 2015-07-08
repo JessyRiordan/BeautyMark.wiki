@@ -1,10 +1,11 @@
-# Login Page
+# Mobile
+## Login Page
 ![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/login_page.png)
-# Home Page
+## Home Page
 ![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/homepage.png)
-# Category Detail Page
+## Category Detail Page
 ![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/category_detail_page.png)
-# Item Detail Page
+## Item Detail Page
 ![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/item_detail_page.png)
-# Submit Page
+## Submit Page
 ![](https://github.com/JessyRiordan/BeautyMark/blob/specs/specs/submit_page.png)
