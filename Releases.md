@@ -1,5 +1,7 @@
 ##0.0.0-Yak-Shaving
 
+[0.0.0-Yak-Shaving](https://github.com/JessyRiordan/BeautyMark/releases/tag/0.0.0-yak-shaving)
+
 * Added sketches (wireframes) 
 * Ran yo gulp-webapp 
 * Ran bower install --save angular 
