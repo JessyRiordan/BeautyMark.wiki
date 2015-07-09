@@ -21,3 +21,5 @@
 * A beauty customer can input new Nail products so that they can keep track of them.
 
 **A beauty customer can delete a beauty product (item) so that they know they do not own it anymore.** [#7](https://github.com/JessyRiordan/BeautyMark/issues/7)
+
+**A beauty customer can log out of BeautyMark so that no one else can access their data.** [#27](https://github.com/JessyRiordan/BeautyMark/issues/27)
